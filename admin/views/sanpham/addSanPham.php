@@ -87,6 +87,10 @@
                     <p class="text-danger"><?= $_SESSION['error']['ngay_nhap'] ?></p>
                   <?php } ?>
                 </div>
+                <div class="form-group col-12">
+    <label for="mo_ta">Mô tả</label>
+    <textarea name="mo_ta" id="mo_ta" class="form-control"></textarea>
+  </div>
 
                 <div class="form-group col-6">
                   <label>Danh mục</label> <br>

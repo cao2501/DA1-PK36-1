@@ -1,7 +1,7 @@
 <div class="p-4 p-md-5 mb-4 bg-light rounded-3">
   <div class="container-fluid py-5">
-    <h1 class="display-6 fw-bold">Chào mừng đến với Baby Store</h1>
-    <p class="col-md-8 fs-5">Cửa hàng đồ trẻ em: quần áo, phụ kiện, chăm sóc bé... Mua sắm dễ dàng và an toàn.</p>
+    <h1 class="display-6 fw-bold">Chào mừng đến với PK36 Store</h1>
+    <p class="col-md-8 fs-5">Cửa hàng phụ kiện điện thoại chính hãng: ốp lưng, tai nghe, sạc dự phòng, cáp sạc... Chất lượng cao, giá tốt nhất.</p>
     <a class="btn btn-primary btn-lg" href="<?= BASE_URL ?>?act=danh-sach-san-pham">Mua sắm ngay</a>
   </div>
 </div>

@@ -2,7 +2,7 @@
   <?php if (!empty($currentCategory)): ?>
     Danh mục: <?= htmlspecialchars($currentCategory['ten_danh_muc']) ?>
   <?php else: ?>
-    Tất cả sản phẩm
+    Tất cả phụ kiện điện thoại
   <?php endif; ?>
 </h2>
 <div class="row g-3">

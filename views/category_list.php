@@ -1,4 +1,4 @@
-<h2 class="mb-3">Danh mục</h2>
+<h2 class="mb-3">Danh mục phụ kiện điện thoại</h2>
 <div class="row g-3">
 <?php if (!empty($danhMucs)): foreach($danhMucs as $dm): ?>
   <div class="col-12 col-sm-6 col-md-4 col-lg-3">

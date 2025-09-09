@@ -1,7 +1,7 @@
     </div>
 <footer class="border-top py-4 mt-5">
     <div class="container d-flex justify-content-between">
-        <span>&copy; <?= date('Y') ?> Baby Store</span>
+        <span>&copy; <?= date('Y') ?> PK36 Store - Phụ kiện điện thoại chính hãng</span>
         <?php if (!empty($_SESSION['user']['chuc_vu_id']) && (int)$_SESSION['user']['chuc_vu_id'] === 1): ?>
             <a href="<?= BASE_URL_ADMIN ?>" class="text-decoration-none">Vào Admin</a>
         <?php endif; ?>

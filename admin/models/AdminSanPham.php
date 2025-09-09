@@ -54,7 +54,7 @@ class AdminSanPham
     public function insertAlbumAnhSanPham($san_pham_id, $link_hinh_anh)
     {
         try {
-            $sql = 'INSERT INTO album_anh_san_pham (id_san_pham, duong_dan_anh)
+            $sql = 'INSERT INTO hinh_anh_san_phams(id, duong_dan_anh)
             VALUES (:san_pham_id, :link_hinh_anh)';
 
             $stmt = $this->conn->prepare($sql);
@@ -89,7 +89,7 @@ class AdminSanPham
     public function getListAnhSanPham($id)
     {
         try {
-            $sql = 'SELECT * FROM album_anh_san_pham WHERE id_san_pham = :id ';
+            $sql = 'SELECT * FROM hinh_anh_san_phams WHERE id = :id ';
 
             $stmt = $this->conn->prepare($sql);
 
@@ -142,7 +142,7 @@ class AdminSanPham
     public function getDetailAnhSanPham($id)
     {
         try {
-            $sql = 'SELECT * FROM album_anh_san_pham WHERE id= :id';
+            $sql = 'SELECT * FROM hinh_anh_san_phams WHERE id= :id';
 
             $stmt = $this->conn->prepare($sql);
 
@@ -158,7 +158,7 @@ class AdminSanPham
     public function updateAnhSanPham($id, $new_file)
     {
         try {
-            $sql = 'UPDATE album_anh_san_pham
+            $sql = 'UPDATE hinh_anh_san_phams
             SET 
                 duong_dan_anh = :new_file    
             WHERE id = :id';
@@ -180,7 +180,7 @@ class AdminSanPham
     public function destroyAnhSanPham($id)
     {
         try {
-            $sql = 'DELETE FROM album_anh_san_pham WHERE id = :id';
+            $sql = 'DELETE FROM hinh_anh_san_phams WHERE id = :id';
 
             $stmt = $this->conn->prepare($sql);
 

@@ -6,15 +6,13 @@
 // define('BASE_URL_ADMIN', 'http://localhost/duAn1/admin/');
 
 
-define('BASE_URL', 'http://localhost:8001/');
+define('BASE_URL', 'http://localhost/PhoneDuAn-main/');
+define('BASE_URL_ADMIN', 'http://localhost/PhoneDuAn-main/admin/');
 
-// Đường dẫn vào phần admin
-define('BASE_URL_ADMIN', 'http://localhost:8001/admin/');
 
 define('DB_HOST'    , 'localhost');
 define('DB_PORT'    , 3306);
 define('DB_USERNAME', 'root');
 define('DB_PASSWORD', '');
-define('DB_NAME'    , 'phoneweb');  // Tên database
-
-define('PATH_ROOT'    , __DIR__ . '/../');
+define('DB_NAME'    , 'phoneweb');
+define('PATH_ROOT'  , __DIR__ . '/../');

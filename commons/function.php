@@ -23,8 +23,13 @@ function connectDB() {
 }
 
 
-//thêm file
+// ================== UPLOAD FILE ==================
 function uploadFile($file, $folderUpload) {
+    // Nếu không có file thì return null
+    if (empty($file) || empty($file['tmp_name'])) {
+        return null;
+    }
+
     $folder = rtrim($folderUpload, "/\\") . "/";
     $originalName = basename($file['name']);
     $safeName = preg_replace('/[^A-Za-z0-9._-]/', '-', $originalName);
@@ -54,14 +59,18 @@ function uploadFile($file, $folderUpload) {
     }  
     return null;
 }
-//xoá file
+
+
+// ================== DELETE FILE ==================
 function deleteFile($file) {
     $pathDelete = PATH_ROOT . $file;
     if (file_exists($pathDelete)) {
         unlink($pathDelete);
     }
 }
-// Xoá session sau khi load trang
+
+
+// ================== DELETE SESSION ERROR ==================
 function deleteSessionError() {
     if (isset($_SESSION['flash'])) {
         // Huỷ session sau khi đã tải trang
@@ -70,8 +79,15 @@ function deleteSessionError() {
         session_destroy();
     }
 }
-// upload  = update ablum ảnh
+
+
+// ================== UPLOAD FILE ALBUM ==================
 function uploadFileAlbum($file, $folderUpload , $key) {
+    // Nếu không có file thì return null
+    if (empty($file['tmp_name'][$key])) {
+        return null;
+    }
+
     $folder = rtrim($folderUpload, "/\\") . "/";
     $originalName = basename($file['name'][$key]);
     $safeName = preg_replace('/[^A-Za-z0-9._-]/', '-', $originalName);
@@ -101,4 +117,3 @@ function uploadFileAlbum($file, $folderUpload , $key) {
     }  
     return null;
 }
-//debug

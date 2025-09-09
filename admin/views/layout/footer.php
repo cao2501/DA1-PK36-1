@@ -1,8 +1,8 @@
   <footer class="main-footer">
     <div class="float-right d-none d-sm-block">
-     By <b>LUCK5</b>
+     By <b>PK36 Team</b>
     </div>
-    <strong>Website Baby LUCK5 </strong>
+    <strong>Website PK36 </strong>
   </footer>
 
   <!-- Control Sidebar -->
